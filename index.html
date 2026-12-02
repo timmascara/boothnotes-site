@@ -105,6 +105,8 @@ p{max-width:66ch}
 .w.c1{background:rgba(255,125,156,.34);box-shadow:inset 0 -2px 0 rgba(218,74,113,.7)}
 .w.c2{background:rgba(79,217,154,.32);box-shadow:inset 0 -2px 0 rgba(26,166,103,.7)}
 .w.c5{background:rgba(255,140,66,.36);box-shadow:inset 0 -2px 0 rgba(221,94,18,.75)}
+.ln{border-radius:3px;padding:.12em .1em;margin:0 -.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ln.c1{background:rgba(255,125,156,.26)}
 .w.hint{box-shadow:inset 0 -2px 0 rgba(30,27,22,.35)}
 .w.flash{animation:hlflash 1.2s ease 2}
 @keyframes hlflash{50%{filter:brightness(1.6) saturate(1.5)}}
@@ -208,7 +210,7 @@ footer a{color:var(--muted)}
     <div>
       <p class="eyebrow">Manuscript prep for audiobook narrators</p>
       <h1>Mark a word once. The whole book remembers.</h1>
-      <p class="lede">Pronunciation notes, voice memos and Apple Pencil ink, on the manuscript itself. Mark a name on page four and it glows on page three hundred, with your note and your own voice one tap away.</p>
+      <p class="lede">Pronunciation notes, voice memos, highlighted lines and Apple Pencil ink, on the manuscript itself. Mark a name on page four and it glows on page three hundred, with your note and your own voice one tap away.</p>
       <div class="cta">
         <a class="btn btn-primary at-launch" href="https://apps.apple.com/app/id6807233266" id="storeHero">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4c.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
@@ -223,11 +225,11 @@ footer a{color:var(--muted)}
           Email me when it's out
         </a>
         <a class="btn btn-ghost" href="#try">Try it on this page</a>
-        <p class="fine">Free on iPhone, iPad and Mac. No account needed.</p>
+        <p class="fine">Free on iPhone, iPad and Mac. Nothing to sign in to.</p>
       </div>
     </div>
     <figure class="shot">
-      <img src="./reader.jpg" width="2388" height="1280" alt="Booth Notes on an iPad: a manuscript page with four marked words glowing in different colors, a card showing how to say Maren, and the pronunciation guide docked at the side." fetchpriority="high">
+      <img src="./reader.jpg" width="2388" height="1280" alt="Booth Notes on an iPad: a manuscript page with marked words glowing in different colors, one line highlighted in pink, a card showing how to say Maren, the pen and highlighter bar, and the pronunciation guide docked at the side." fetchpriority="high">
       <figcaption>The sample manuscript that ships with the app, on an iPad.</figcaption>
     </figure>
   </header>
@@ -235,13 +237,13 @@ footer a{color:var(--muted)}
   <section id="try">
     <p class="eyebrow">Try it here</p>
     <h2>A page from the sample manuscript.</h2>
-    <p class="sub">Three words are already marked. Tap any of them, then mark the two that aren't.</p>
+    <p class="sub">Three words are already marked, and one line of dialogue is highlighted in its speaker’s color. Tap any marked word, then mark the two that aren’t.</p>
     <div class="demo">
       <div class="paper" id="paper">
         <p>The ferry to <span class="w c0" data-k="cinderfell" tabindex="0" role="button">Cinderfell</span> ran twice a week, weather permitting, which on that coast meant hardly at all. <span class="w c1" data-k="maren" tabindex="0" role="button">Maren</span> had kept the island’s light for thirty-one years, and she could smell a storm before the glass ever fell — that first cold breath of <span class="w c2" data-k="petrichor" tabindex="0" role="button">petrichor</span> rolling in off the moor.</p>
         <p><span class="w c1" data-k="maren" tabindex="0" role="button">Maren</span> counted the waves the way other people counted sheep. Tonight she counted nine, then lit the lamp, and <span class="w c0" data-k="cinderfell" tabindex="0" role="button">Cinderfell</span> answered the dark the way it always had.</p>
         <p><span class="w" data-k="keeper" tabindex="0" role="button">The Keeper</span> never said the boy’s name the way the mainland did. “<span class="w hint" data-k="eoghan" tabindex="0" role="button">Eoghan</span>,” she said, the old way, and the ferrymen gave up correcting her. He had come across at eleven with one bag and a cough, and he stayed because nobody sent for him.</p>
-        <p>“You’ll keep this light one day,” <span class="w" data-k="keeper" tabindex="0" role="button">the Keeper</span> told him. <span class="w hint" data-k="eoghan" tabindex="0" role="button">Eoghan</span>, who had never been promised anything, wrote it on the wall of the lamp room where she would never look.</p>
+        <p><span class="ln c1">“You’ll keep this light one day,”</span> <span class="w" data-k="keeper" tabindex="0" role="button">the Keeper</span> told him. <span class="w hint" data-k="eoghan" tabindex="0" role="button">Eoghan</span>, who had never been promised anything, wrote it on the wall of the lamp room where she would never look.</p>
         <span class="pg">The Light at Cinderfell · sample</span>
       </div>
       <div class="card" id="card" aria-live="polite">
@@ -273,8 +275,16 @@ footer a{color:var(--muted)}
         <p>A character can have more than one name. “Maren” and “the Keeper” share one color and one voice memo, so however she is named, you hear how you decided she sounds.</p>
       </div>
       <div class="tile">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l-5 5v4h4l5-5M14 6l4 4M12.5 7.5l4 4-6.5 6.5-4-4zM15 4.5l4.5 4.5"/></svg>Highlight a line</h3>
+        <p>Draw the highlighter across a line of dialogue and it stays highlighted, in that character’s color. Tap a name first and the highlighter takes its color, so a two-hander reads at a glance. No Pencil? Select the words and tap Highlight.</p>
+      </div>
+      <div class="tile">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l3.5-1 11-11-2.5-2.5-11 11L3 21zM14 5.5l2-2a1.8 1.8 0 0 1 2.5 0l0 0a1.8 1.8 0 0 1 0 2.5l-2 2"/></svg>Apple Pencil ink</h3>
-        <p>Scribble in the margins with pressure-aware, low-latency ink. Your finger still scrolls. A pen tap on a word opens its note instead of drawing.</p>
+        <p>Write breaths, beats and reminders in the margins with low-latency Pencil ink. Your finger still scrolls. Hold the tip still at the end of an underline and it snaps straight. A Pencil tap on a word opens its note instead of drawing.</p>
+      </div>
+      <div class="tile">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Never lose your place</h3>
+        <p>The app reads the chapters out of the manuscript and lays every page out in a grid you can jump around. Bookmark where you stopped recording and the library card says “stopped at p.147” before you open the book. Pinch to zoom, or let Fit text make the print as big as the screen allows.</p>
       </div>
     </div>
   </section>
@@ -285,6 +295,7 @@ footer a{color:var(--muted)}
         <p class="eyebrow">Built in a real booth</p>
         <h2>Prep on the iPad. Record with the same manuscript open.</h2>
         <p>Booth Notes was built by a working narrator for his own sessions. Prep on the couch with the Pencil, then open the same book on the Mac in the booth, every note and every memo already there. The Guide lists every word and every character, searchable, with page jumps, and it exports.</p>
+        <p>Your devices share one library through your own iCloud, with nothing to sign in to. If the iPad in the booth belongs to someone else, invite its Apple ID and it opens your library too.</p>
         <p>Books in a series share one cast, so the next book arrives already knowing how to say everyone’s name.</p>
       </div>
       <div class="devices">
@@ -296,28 +307,29 @@ footer a{color:var(--muted)}
   </section>
 
   <section>
-    <h2>Free. Sync is the one thing that costs money.</h2>
-    <p class="sub">Everything you prep stays on your device unless you turn sync on. No ads, no analytics, no tracking, and no account required.</p>
+    <h2>Free. All of it.</h2>
+    <p class="sub">Your library lives on your device and in your own iCloud. No ads, no analytics, no tracking, and no account to make.</p>
     <div class="plans">
       <div class="plan">
         <p class="tier">Booth Notes</p>
         <p class="price">Free</p>
-        <p class="who">One device, everything on it.</p>
+        <p class="who">Everything, on every device.</p>
         <ul>
           <li>Unlimited manuscripts, words, memos and ink</li>
-          <li>The Guide, the cast, series sharing</li>
+          <li>The Guide, the cast, series sharing, highlighted lines</li>
           <li>Backup to a file and restore anywhere</li>
           <li>Works fully offline</li>
         </ul>
       </div>
       <div class="plan pro">
-        <p class="tier">Booth Notes Pro</p>
-        <p class="price">$39.99 <small>/ year · 14-day free trial</small></p>
+        <p class="tier">iCloud &amp; sharing</p>
+        <p class="price">Free <small>/ no subscription</small></p>
         <p class="who">Every device you narrate from.</p>
         <ul>
-          <li>Cloud sync: iPad, iPhone and Mac stay identical</li>
+          <li>iPad, iPhone and Mac stay identical, through your own iCloud</li>
+          <li>Share your library with another Apple ID, such as the booth iPad</li>
           <li>Your library comes back if a device is lost</li>
-          <li>Sold by Apple, cancel any time in Settings</li>
+          <li>Supported by optional tips, never required</li>
         </ul>
       </div>
     </div>
@@ -328,11 +340,11 @@ footer a{color:var(--muted)}
     <div class="faq">
       <details>
         <summary>Do I need an account?</summary>
-        <p>No. Tap “Not now” on the first screen and every feature works on that device. An account only exists to sync across devices, and that is what Pro pays for.</p>
+        <p>No, and there isn't one to make. Booth Notes has nothing to sign in to. Your devices share one library through your own iCloud.</p>
       </details>
       <details>
         <summary>I work under NDA. Where does the manuscript go?</summary>
-        <p>Nowhere, unless you turn sync on. Without sync the PDF, your notes and your memos never leave the device. With sync they are stored in your own account, readable only by you, and deleting the account deletes them.</p>
+        <p>Onto your device and, if you use iCloud, into your own private iCloud storage. That is all. We run no server that holds it, and Apple gives us no way to look inside your iCloud. You can share a library with another Apple ID, and only when you invite them.</p>
       </details>
       <details>
         <summary>What files does it take?</summary>
@@ -340,7 +352,11 @@ footer a{color:var(--muted)}
       </details>
       <details>
         <summary>Does it work on the Mac?</summary>
-        <p>Yes. It is the iPad app running on Apple Silicon Macs from the Mac App Store, with recording and playback. There is no Pencil on a Mac, so ink is read-only there.</p>
+        <p>Yes. It is the iPad app running on Apple Silicon Macs from the Mac App Store, with recording and playback. Everything you marked, highlighted and wrote on the iPad is there. The Pencil itself stays an iPad thing.</p>
+      </details>
+      <details>
+        <summary>Is it really free? What is the catch?</summary>
+        <p>All of it is free, with no subscription and nothing locked. It is made by one working narrator. There is an optional one-time tip inside the app, mentioned at most once a year, and nothing changes whether you tip or not.</p>
       </details>
     </div>
   </section>
